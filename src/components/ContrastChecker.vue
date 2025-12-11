@@ -1,59 +1,6 @@
 <template>
   <div class="contrast-checker">
     <h3>🔍 Проверка контрастности (WCAG)</h3>
-
-    <!-- <div class="color-selectors">
-      <div class="color-selector">
-        <label>Фон:</label>
-        <input type="color" v-model="backgroundColor" class="color-input" />
-        <span class="color-value">{{ backgroundColor }}</span>
-      </div>
-
-      <div class="color-selector">
-        <label>Текст:</label>
-        <input type="color" v-model="textColor" class="color-input" />
-        <span class="color-value">{{ textColor }}</span>
-      </div>
-
-      <button @click="swapColors" class="swap-btn" title="Поменять цвета местами">⇄</button>
-    </div>
-
-    <div class="contrast-results" v-if="contrastRatio">
-      <div class="ratio-display">
-        <h4>Коэффициент контрастности:</h4>
-        <div class="ratio-value">{{ contrastRatio }}:1</div>
-      </div>
-
-      <div class="accessibility-level" :style="{ color: accessibility.color }">
-        <strong>Уровень WCAG: {{ accessibility.level }}</strong>
-        <div class="level-desc">{{ accessibility.text }}</div>
-      </div>
-
-      <div class="visual-example">
-        <h4>Визуальный пример:</h4>
-        <div
-          class="example-box"
-          :style="{
-            backgroundColor: backgroundColor,
-            color: textColor,
-          }"
-        >
-          <p class="example-text-large">Крупный текст 24px</p>
-          <p class="example-text-normal">Обычный текст 16px</p>
-          <p class="example-text-small">Мелкий текст 12px</p>
-        </div>
-      </div> -->
-
-    <!-- <div class="recommendations" v-if="accessibility.level !== 'AAA'">
-      <h4>Рекомендации:</h4>
-      <ul>
-        <li v-if="contrastRatio < 4.5">
-          • Используйте для крупного текста (≥ 24px) или графических элементов
-        </li>
-        <li v-if="contrastRatio < 3">• Не рекомендуется для текста любого размера</li>
-        <li>• Попробуйте сделать фон темнее или текст светлее</li>
-      </ul>
-    </div> -->
     <div class="palette-checks" v-if="palette.length > 0">
       <h4>Проверка контрастов в палитре:</h4>
       <div class="contrast-grid">
